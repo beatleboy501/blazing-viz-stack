@@ -1,0 +1,24 @@
+{
+  "name": "blazing-viz-stack",
+  "private": "true",
+  "version": "1.0.0",
+  "description": "The blazing fast data viz app",
+  "scripts": {
+    "dev": "npm run dev -w apps/api & npm run dev -w apps/web",
+    "lint": "eslint .",
+    "build": "npm run build -ws"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "author": "YoMomma",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.5.0",
+    "eslint-plugin-sonarjs": "^4.0.3",
+    "typescript-eslint": "^8.61.2-alpha.3"
+  }
+}
